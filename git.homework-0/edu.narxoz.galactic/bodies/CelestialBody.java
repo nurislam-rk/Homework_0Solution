@@ -2,6 +2,7 @@ public abstract class CelestialBody {
     private String name;
     private double x;
     private double y;
+    //comment
 
     protected CelestialBody(String name, double x, double y) {
         this.name = name;
